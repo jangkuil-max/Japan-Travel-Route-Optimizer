@@ -1,0 +1,1165 @@
+{
+  "exists": true,
+  "updatedAt": 1796740657707,
+  "activeTripId": "qaoawk8",
+  "trips": [
+    {
+      "id": "qaoawk8",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-27",
+      "regionHint": "일본 시즈오카",
+      "displayStartHour": 6,
+      "displayEndHour": 23,
+      "colorOrder": [
+        "#FF6B6B",
+        "#FFD93D",
+        "#9B59B6",
+        "#4D96FF",
+        "#6BCB77",
+        "#F39C12"
+      ],
+      "colorLabels": {
+        "#FF6B6B": "관광지",
+        "#4D96FF": "1차 숙소",
+        "#6BCB77": "2차 숙소",
+        "#FFD93D": "쇼핑",
+        "#9B59B6": "맛집",
+        "#F39C12": "공항"
+      },
+      "activities": [
+        {
+          "id": "oeeah6s",
+          "date": "2027-01-21",
+          "title": "입국",
+          "location": "시즈오카 공항",
+          "startTime": 16,
+          "duration": 2.5,
+          "color": "#F39C12"
+        },
+        {
+          "id": "sdwl1d7",
+          "date": "2027-01-21",
+          "title": "toyoko inn shinfuji",
+          "location": "toyoko inn shinfuji",
+          "startTime": 20.5,
+          "duration": 11,
+          "color": "#4D96FF"
+        },
+        {
+          "id": "m15xz8f",
+          "date": "2027-01-22",
+          "title": "꿈의 대교",
+          "location": "시즈오카 꿈의대교",
+          "startTime": 8,
+          "duration": 2.5,
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "8vpimkt",
+          "date": "2027-01-27",
+          "title": "출국",
+          "location": "시즈오카 공항",
+          "startTime": 19,
+          "duration": 2.5,
+          "color": "#F39C12"
+        },
+        {
+          "id": "ccqbspm",
+          "date": "2027-01-21",
+          "title": "비행기 이동",
+          "location": "",
+          "startTime": 14,
+          "duration": 2,
+          "color": "#339af0",
+          "isTransport": true,
+          "transportType": "flight"
+        },
+        {
+          "id": "yeyc7g3",
+          "date": "2027-01-27",
+          "title": "비행기 이동",
+          "location": "",
+          "startTime": 21.5,
+          "duration": 2,
+          "color": "#339af0",
+          "isTransport": true,
+          "transportType": "flight"
+        },
+        {
+          "id": "5i9c055",
+          "date": "2027-01-22",
+          "title": "toyoko inn shinfuji",
+          "location": "toyoko inn shinfuji",
+          "startTime": 21.5,
+          "duration": 10,
+          "color": "#4D96FF"
+        },
+        {
+          "id": "ponbf13",
+          "date": "2027-01-23",
+          "title": "toyoko inn shinfuji",
+          "location": "toyoko inn shinfuji",
+          "startTime": 21.5,
+          "duration": 10,
+          "color": "#4D96FF"
+        },
+        {
+          "id": "idt1ubc",
+          "date": "2027-01-26",
+          "title": "KOKO HOTEL",
+          "location": "코코호텔 시즈오카",
+          "startTime": 21.5,
+          "duration": 12,
+          "color": "#6BCB77"
+        },
+        {
+          "id": "u3vuemk",
+          "date": "2027-01-25",
+          "title": "KOKO HOTEL",
+          "location": "코코호텔 시즈오카",
+          "startTime": 21.5,
+          "duration": 10,
+          "color": "#6BCB77"
+        },
+        {
+          "id": "dckifmp",
+          "date": "2027-01-24",
+          "title": "KOKO HOTEL",
+          "location": "코코호텔 시즈오카",
+          "startTime": 21.5,
+          "duration": 10,
+          "color": "#6BCB77"
+        },
+        {
+          "id": "mf91c8t",
+          "date": "2027-01-22",
+          "title": "시라이토 폭포",
+          "location": "시라이토 폭포",
+          "startTime": 13.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "z2mwdbe",
+          "date": "2027-01-22",
+          "title": "후지산 세계 유산 센터",
+          "location": "후지산 세계 유산 센터",
+          "startTime": 16,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "ev2u68a",
+          "date": "2027-01-22",
+          "title": "새 일정 (더블클릭해 이름 변경)",
+          "location": "이온몰 후지",
+          "startTime": 18.5,
+          "duration": 2.5,
+          "color": "#FFD93D",
+          "isTransport": false
+        },
+        {
+          "id": "dgatrnd",
+          "date": "2027-01-24",
+          "title": "새 일정 (더블클릭해 이름 변경)",
+          "location": "미호노 마쓰바라",
+          "startTime": 9,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "nhur7tu",
+          "date": "2027-01-27",
+          "title": "유니클로 시즈오카",
+          "location": "유니클로 시즈오카",
+          "startTime": 11.5,
+          "duration": 2.5,
+          "color": "#FFD93D",
+          "isTransport": false
+        },
+        {
+          "id": "yw32xe8",
+          "date": "2027-01-26",
+          "title": "새 일정 (더블클릭해 이름 변경)",
+          "location": "시즈오카 parche",
+          "startTime": 11,
+          "duration": 3,
+          "color": "#FFD93D",
+          "isTransport": false
+        },
+        {
+          "id": "f6og6ww",
+          "date": "2027-01-24",
+          "title": "새 일정 (더블클릭해 이름 변경)",
+          "location": "아오바 오뎅거리",
+          "startTime": 19,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "4ipo5z3",
+          "date": "2027-01-24",
+          "title": "새 일정 (더블클릭해 이름 변경)",
+          "location": "니혼다이라 전망대",
+          "startTime": 12.5,
+          "duration": 4,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "tee9rlv",
+          "date": "2027-01-24",
+          "title": "KOKO HOTEL",
+          "location": "코코호텔 시즈오카",
+          "startTime": 21.5,
+          "duration": 10,
+          "color": "#6BCB77"
+        },
+        {
+          "id": "q1pdtvq",
+          "date": "2027-01-24",
+          "title": "KOKO HOTEL",
+          "location": "코코호텔 시즈오카",
+          "startTime": 17.5,
+          "duration": 1,
+          "color": "#6BCB77"
+        },
+        {
+          "id": "m8s45yy",
+          "date": "2027-01-22",
+          "title": "타누키호",
+          "location": "타누키호",
+          "startTime": 11,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "chu1fza",
+          "date": "2027-01-23",
+          "title": "새 일정",
+          "location": "아라쿠라야마 센겐공원",
+          "startTime": 8.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        }
+      ]
+    },
+    {
+      "id": "j8qi57n",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "regionHint": "부산",
+      "displayStartHour": 5,
+      "displayEndHour": 24,
+      "colorOrder": [
+        "#FF6B6B",
+        "#FFD93D",
+        "#9B59B6",
+        "#4D96FF",
+        "#6BCB77",
+        "#F39C12"
+      ],
+      "colorLabels": {
+        "#FF6B6B": "관광지",
+        "#4D96FF": "1차 숙소",
+        "#6BCB77": "2차 숙소",
+        "#FFD93D": "쇼핑",
+        "#9B59B6": "맛집",
+        "#F39C12": "이동"
+      },
+      "activities": [
+        {
+          "id": "x0rzd90",
+          "date": "2027-01-09",
+          "title": "KTX",
+          "location": "동탄역",
+          "startTime": 7,
+          "duration": 2.5,
+          "color": "#F39C12",
+          "isTransport": false
+        },
+        {
+          "id": "goslp7v",
+          "date": "2027-01-10",
+          "title": "KTX",
+          "location": "부산역",
+          "startTime": 19.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "uofsew1",
+          "date": "2027-01-09",
+          "title": "부산 인근 모닝 카페",
+          "location": "부산 근처 모닝 카페",
+          "startTime": 9.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "801ahyi",
+          "date": "2027-01-09",
+          "title": "부산 주변 역사 신사 & 거리",
+          "location": "부산 신사",
+          "startTime": 10.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "7hud6r6",
+          "date": "2027-01-09",
+          "title": "부산 인근 특산 요리 점심",
+          "location": "부산 근처 맛집",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "2wz6p1p",
+          "date": "2027-01-09",
+          "title": "부산 주변 공원 & 산책로",
+          "location": "부산 공원",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "mc3rx6j",
+          "date": "2027-01-09",
+          "title": "부산 인근 해산물 & 정식 저녁",
+          "location": "부산 근처 식당가",
+          "startTime": 18,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "k0v0qz2",
+          "date": "2027-01-09",
+          "title": "부산 주변 전망대",
+          "location": "부산 전망대",
+          "startTime": 20,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "ljm438o",
+          "date": "2027-01-10",
+          "title": "부산 인근 베이커리 조식",
+          "location": "부산 근처 베이커리",
+          "startTime": 8.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "bxjxdae",
+          "date": "2027-01-10",
+          "title": "부산 주변 전통 시장 투어",
+          "location": "부산 시장",
+          "startTime": 10,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "gloh7a1",
+          "date": "2027-01-10",
+          "title": "부산 인근 정식 & 덮밥 점심",
+          "location": "부산 근처 식당",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "hjq6d37",
+          "date": "2027-01-10",
+          "title": "부산 주변 역사 신사 & 거리",
+          "location": "부산 신사",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "8up64qv",
+          "date": "2027-01-10",
+          "title": "부산 인근 야키니쿠 저녁",
+          "location": "부산 근처 야키니쿠",
+          "startTime": 17.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        }
+      ]
+    },
+    {
+      "id": "hlzzpg5",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-27",
+      "regionHint": "오키나와",
+      "displayStartHour": 4,
+      "displayEndHour": 24,
+      "colorOrder": [
+        "#FF6B6B",
+        "#FFD93D",
+        "#9B59B6",
+        "#4D96FF",
+        "#6BCB77",
+        "#F39C12"
+      ],
+      "colorLabels": {
+        "#FF6B6B": "관광지",
+        "#4D96FF": "1차 숙소",
+        "#6BCB77": "2차 숙소",
+        "#FFD93D": "쇼핑",
+        "#9B59B6": "맛집",
+        "#F39C12": "공항"
+      },
+      "activities": [
+        {
+          "id": "bpucb3v",
+          "date": "2027-01-24",
+          "title": "포크 타마고 오니기리 아침",
+          "location": "포크타마고 오니기리 마키시시장점",
+          "startTime": 8.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "qs06edz",
+          "date": "2027-01-24",
+          "title": "지하철 이동",
+          "location": "19분",
+          "startTime": 9.5,
+          "duration": 0.5,
+          "color": "#7950f2",
+          "isTransport": true,
+          "transportType": "subway"
+        },
+        {
+          "id": "zmt5la8",
+          "date": "2027-01-24",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 10,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "tgsmbqs",
+          "date": "2027-01-24",
+          "title": "걷기 이동",
+          "location": "11분",
+          "startTime": 12,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "8cvrnyb",
+          "date": "2027-01-24",
+          "title": "슈리성 인근 특산 요리 점심 (관광지 인근)",
+          "location": "슈리성 근처 맛집",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "2o49whf",
+          "date": "2027-01-24",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 14,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "6uh23ij",
+          "date": "2027-01-24",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "z3j3i4j",
+          "date": "2027-01-24",
+          "title": "걷기 이동",
+          "location": "12분",
+          "startTime": 17.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "mtwpkhj",
+          "date": "2027-01-24",
+          "title": "슈리성 인근 해산물 & 정식 저녁 (관광지 인근)",
+          "location": "슈리성 근처 식당가",
+          "startTime": 18,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "ce2hxg1",
+          "date": "2027-01-24",
+          "title": "버스 이동",
+          "location": "23분",
+          "startTime": 19.5,
+          "duration": 0.5,
+          "color": "#20c997",
+          "isTransport": true,
+          "transportType": "bus"
+        },
+        {
+          "id": "wey89pd",
+          "date": "2027-01-24",
+          "title": "슈리성 근처 식당가 주변 전망대",
+          "location": "슈리성 근처 식당가 전망대",
+          "startTime": 20,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "2lo15c9",
+          "date": "2027-01-25",
+          "title": "슈리성 근처 식당가 전망대 인근 모닝 카페 (관광지 인근)",
+          "location": "슈리성 근처 식당가 전망대 근처 모닝 카페",
+          "startTime": 8.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "mu5ouyi",
+          "date": "2027-01-25",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 9.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "nfnfo8k",
+          "date": "2027-01-25",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 10,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "gjf451r",
+          "date": "2027-01-25",
+          "title": "걷기 이동",
+          "location": "12분",
+          "startTime": 12,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "cmycnmc",
+          "date": "2027-01-25",
+          "title": "슈리성 인근 정식 & 덮밥 점심 (관광지 인근)",
+          "location": "슈리성 근처 식당",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "un32bc5",
+          "date": "2027-01-25",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 14,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "2dor8dv",
+          "date": "2027-01-25",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "oru3zwr",
+          "date": "2027-01-25",
+          "title": "걷기 이동",
+          "location": "11분",
+          "startTime": 17.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "7wct1s8",
+          "date": "2027-01-25",
+          "title": "슈리성 인근 야키니쿠 저녁 (관광지 인근)",
+          "location": "슈리성 근처 야키니쿠",
+          "startTime": 18,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "5ob924g",
+          "date": "2027-01-25",
+          "title": "버스 이동",
+          "location": "23분",
+          "startTime": 19.5,
+          "duration": 0.5,
+          "color": "#20c997",
+          "isTransport": true,
+          "transportType": "bus"
+        },
+        {
+          "id": "xyymasd",
+          "date": "2027-01-25",
+          "title": "슈리성 근처 야키니쿠 주변 전망대",
+          "location": "슈리성 근처 야키니쿠 전망대",
+          "startTime": 20,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "v82dzel",
+          "date": "2027-01-26",
+          "title": "슈리성 근처 야키니쿠 전망대 인근 모닝 카페 (관광지 인근)",
+          "location": "슈리성 근처 야키니쿠 전망대 근처 모닝 카페",
+          "startTime": 8.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "8ltkn8s",
+          "date": "2027-01-26",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 9.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "wmkfxnd",
+          "date": "2027-01-26",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 10,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "k9xxvfm",
+          "date": "2027-01-26",
+          "title": "걷기 이동",
+          "location": "10분",
+          "startTime": 12,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "v6b5pkv",
+          "date": "2027-01-26",
+          "title": "슈리성 인근 라멘 & 교자 점심 (관광지 인근)",
+          "location": "슈리성 근처 라멘집",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "nijmsre",
+          "date": "2027-01-26",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 14,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "39pnadb",
+          "date": "2027-01-26",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "u23iq0l",
+          "date": "2027-01-26",
+          "title": "걷기 이동",
+          "location": "12분",
+          "startTime": 17.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "vbadkww",
+          "date": "2027-01-26",
+          "title": "슈리성 인근 향토 요리 저녁 (관광지 인근)",
+          "location": "슈리성 근처 본점 식당",
+          "startTime": 18,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "ucl84qm",
+          "date": "2027-01-26",
+          "title": "버스 이동",
+          "location": "23분",
+          "startTime": 19.5,
+          "duration": 0.5,
+          "color": "#20c997",
+          "isTransport": true,
+          "transportType": "bus"
+        },
+        {
+          "id": "tqr2qde",
+          "date": "2027-01-26",
+          "title": "슈리성 근처 본점 식당 주변 전망대",
+          "location": "슈리성 근처 본점 식당 전망대",
+          "startTime": 20,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "anpg348",
+          "date": "2027-01-27",
+          "title": "슈리성 근처 본점 식당 전망대 인근 모닝 카페 (관광지 인근)",
+          "location": "슈리성 근처 본점 식당 전망대 근처 모닝 카페",
+          "startTime": 8.5,
+          "duration": 1,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "ihngcv4",
+          "date": "2027-01-27",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 9.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "6rh3rwp",
+          "date": "2027-01-27",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 10,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "garomex",
+          "date": "2027-01-27",
+          "title": "걷기 이동",
+          "location": "11분",
+          "startTime": 12,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "w2lodcz",
+          "date": "2027-01-27",
+          "title": "슈리성 인근 특산 요리 점심 (관광지 인근)",
+          "location": "슈리성 근처 맛집",
+          "startTime": 12.5,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "251xf1z",
+          "date": "2027-01-27",
+          "title": "걷기 이동",
+          "location": "5분",
+          "startTime": 14,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "vzixqnq",
+          "date": "2027-01-27",
+          "title": "슈리성 공원 산책",
+          "location": "슈리성",
+          "startTime": 14.5,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        },
+        {
+          "id": "9gy27mm",
+          "date": "2027-01-27",
+          "title": "걷기 이동",
+          "location": "12분",
+          "startTime": 17.5,
+          "duration": 0.5,
+          "color": "#495057",
+          "isTransport": true,
+          "transportType": "walk"
+        },
+        {
+          "id": "r80w21d",
+          "date": "2027-01-27",
+          "title": "슈리성 인근 해산물 & 정식 저녁 (관광지 인근)",
+          "location": "슈리성 근처 식당가",
+          "startTime": 18,
+          "duration": 1.5,
+          "color": "#9B59B6",
+          "isTransport": false
+        },
+        {
+          "id": "rhsd7xc",
+          "date": "2027-01-27",
+          "title": "버스 이동",
+          "location": "23분",
+          "startTime": 19.5,
+          "duration": 0.5,
+          "color": "#20c997",
+          "isTransport": true,
+          "transportType": "bus"
+        },
+        {
+          "id": "uczrp3s",
+          "date": "2027-01-27",
+          "title": "슈리성 근처 식당가 주변 전망대",
+          "location": "슈리성 근처 식당가 전망대",
+          "startTime": 20,
+          "duration": 2,
+          "color": "#FF6B6B",
+          "isTransport": false
+        }
+      ]
+    },
+    {
+      "id": "irjkdx0",
+      "startDate": "2027-02-10",
+      "endDate": "2027-02-13",
+      "regionHint": "캐나다 벤쿠버",
+      "displayStartHour": 6,
+      "displayEndHour": 24,
+      "colorOrder": [
+        "#FF6B6B",
+        "#FFD93D",
+        "#9B59B6",
+        "#4D96FF",
+        "#6BCB77",
+        "#F39C12"
+      ],
+      "colorLabels": {
+        "#FF6B6B": "관광지",
+        "#4D96FF": "1차 숙소",
+        "#6BCB77": "2차 숙소",
+        "#FFD93D": "쇼핑",
+        "#9B59B6": "맛집",
+        "#F39C12": "공항"
+      },
+      "activities": []
+    }
+  ],
+  "startDate": "2027-01-21",
+  "endDate": "2027-01-27",
+  "regionHint": "일본 시즈오카",
+  "displayStartHour": 6,
+  "displayEndHour": 23,
+  "colorOrder": [
+    "#FF6B6B",
+    "#FFD93D",
+    "#9B59B6",
+    "#4D96FF",
+    "#6BCB77",
+    "#F39C12"
+  ],
+  "colorLabels": {
+    "#FF6B6B": "관광지",
+    "#4D96FF": "1차 숙소",
+    "#6BCB77": "2차 숙소",
+    "#FFD93D": "쇼핑",
+    "#9B59B6": "맛집",
+    "#F39C12": "공항"
+  },
+  "activities": [
+    {
+      "id": "oeeah6s",
+      "date": "2027-01-21",
+      "title": "입국",
+      "location": "시즈오카 공항",
+      "startTime": 16,
+      "duration": 2.5,
+      "color": "#F39C12"
+    },
+    {
+      "id": "sdwl1d7",
+      "date": "2027-01-21",
+      "title": "toyoko inn shinfuji",
+      "location": "toyoko inn shinfuji",
+      "startTime": 20.5,
+      "duration": 11,
+      "color": "#4D96FF"
+    },
+    {
+      "id": "m15xz8f",
+      "date": "2027-01-22",
+      "title": "꿈의 대교",
+      "location": "시즈오카 꿈의대교",
+      "startTime": 8,
+      "duration": 2.5,
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "8vpimkt",
+      "date": "2027-01-27",
+      "title": "출국",
+      "location": "시즈오카 공항",
+      "startTime": 19,
+      "duration": 2.5,
+      "color": "#F39C12"
+    },
+    {
+      "id": "ccqbspm",
+      "date": "2027-01-21",
+      "title": "비행기 이동",
+      "location": "",
+      "startTime": 14,
+      "duration": 2,
+      "color": "#339af0",
+      "isTransport": true,
+      "transportType": "flight"
+    },
+    {
+      "id": "yeyc7g3",
+      "date": "2027-01-27",
+      "title": "비행기 이동",
+      "location": "",
+      "startTime": 21.5,
+      "duration": 2,
+      "color": "#339af0",
+      "isTransport": true,
+      "transportType": "flight"
+    },
+    {
+      "id": "5i9c055",
+      "date": "2027-01-22",
+      "title": "toyoko inn shinfuji",
+      "location": "toyoko inn shinfuji",
+      "startTime": 21.5,
+      "duration": 10,
+      "color": "#4D96FF"
+    },
+    {
+      "id": "ponbf13",
+      "date": "2027-01-23",
+      "title": "toyoko inn shinfuji",
+      "location": "toyoko inn shinfuji",
+      "startTime": 21.5,
+      "duration": 10,
+      "color": "#4D96FF"
+    },
+    {
+      "id": "idt1ubc",
+      "date": "2027-01-26",
+      "title": "KOKO HOTEL",
+      "location": "코코호텔 시즈오카",
+      "startTime": 21.5,
+      "duration": 12,
+      "color": "#6BCB77"
+    },
+    {
+      "id": "u3vuemk",
+      "date": "2027-01-25",
+      "title": "KOKO HOTEL",
+      "location": "코코호텔 시즈오카",
+      "startTime": 21.5,
+      "duration": 10,
+      "color": "#6BCB77"
+    },
+    {
+      "id": "dckifmp",
+      "date": "2027-01-24",
+      "title": "KOKO HOTEL",
+      "location": "코코호텔 시즈오카",
+      "startTime": 21.5,
+      "duration": 10,
+      "color": "#6BCB77"
+    },
+    {
+      "id": "mf91c8t",
+      "date": "2027-01-22",
+      "title": "시라이토 폭포",
+      "location": "시라이토 폭포",
+      "startTime": 13.5,
+      "duration": 2,
+      "color": "#FF6B6B",
+      "isTransport": false
+    },
+    {
+      "id": "z2mwdbe",
+      "date": "2027-01-22",
+      "title": "후지산 세계 유산 센터",
+      "location": "후지산 세계 유산 센터",
+      "startTime": 16,
+      "duration": 2,
+      "color": "#FF6B6B",
+      "isTransport": false
+    },
+    {
+      "id": "ev2u68a",
+      "date": "2027-01-22",
+      "title": "새 일정 (더블클릭해 이름 변경)",
+      "location": "이온몰 후지",
+      "startTime": 18.5,
+      "duration": 2.5,
+      "color": "#FFD93D",
+      "isTransport": false
+    },
+    {
+      "id": "dgatrnd",
+      "date": "2027-01-24",
+      "title": "새 일정 (더블클릭해 이름 변경)",
+      "location": "미호노 마쓰바라",
+      "startTime": 9,
+      "duration": 2,
+      "color": "#FF6B6B",
+      "isTransport": false
+    },
+    {
+      "id": "nhur7tu",
+      "date": "2027-01-27",
+      "title": "유니클로 시즈오카",
+      "location": "유니클로 시즈오카",
+      "startTime": 11.5,
+      "duration": 2.5,
+      "color": "#FFD93D",
+      "isTransport": false
+    },
+    {
+      "id": "yw32xe8",
+      "date": "2027-01-26",
+      "title": "새 일정 (더블클릭해 이름 변경)",
+      "location": "시즈오카 parche",
+      "startTime": 11,
+      "duration": 3,
+      "color": "#FFD93D",
+      "isTransport": false
+    },
+    {
+      "id": "f6og6ww",
+      "date": "2027-01-24",
+      "title": "새 일정 (더블클릭해 이름 변경)",
+      "location": "아오바 오뎅거리",
+      "startTime": 19,
+      "duration": 1.5,
+      "color": "#9B59B6",
+      "isTransport": false
+    },
+    {
+      "id": "4ipo5z3",
+      "date": "2027-01-24",
+      "title": "새 일정 (더블클릭해 이름 변경)",
+      "location": "니혼다이라 전망대",
+      "startTime": 12.5,
+      "duration": 4,
+      "color": "#FF6B6B",
+      "isTransport": false
+    },
+    {
+      "id": "tee9rlv",
+      "date": "2027-01-24",
+      "title": "KOKO HOTEL",
+      "location": "코코호텔 시즈오카",
+      "startTime": 21.5,
+      "duration": 10,
+      "color": "#6BCB77"
+    },
+    {
+      "id": "q1pdtvq",
+      "date": "2027-01-24",
+      "title": "KOKO HOTEL",
+      "location": "코코호텔 시즈오카",
+      "startTime": 17.5,
+      "duration": 1,
+      "color": "#6BCB77"
+    },
+    {
+      "id": "m8s45yy",
+      "date": "2027-01-22",
+      "title": "타누키호",
+      "location": "타누키호",
+      "startTime": 11,
+      "duration": 2,
+      "color": "#FF6B6B",
+      "isTransport": false
+    },
+    {
+      "id": "chu1fza",
+      "date": "2027-01-23",
+      "title": "새 일정",
+      "location": "아라쿠라야마 센겐공원",
+      "startTime": 8.5,
+      "duration": 2,
+      "color": "#FF6B6B",
+      "isTransport": false
+    }
+  ]
+}
